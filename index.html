@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consulta de Passaporte</title>
+
+    <link rel="manifest" href="manifest.json">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            padding: 20px;
+            max-width: 500px;
+            margin: auto;
+        }
+        .box {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #003366;
+        }
+        input, button {
+            width: 100%;
+            padding: 14px;
+            font-size: 17px;
+            border-radius: 10px;
+            margin-top: 12px;
+        }
+        input {
+            border: 1px solid #ccc;
+        }
+        button {
+            border: none;
+            background: #003366;
+            color: white;
+            font-weight: bold;
+        }
+        .resultado {
+            margin-top: 20px;
+            background: #e8f0fe;
+            padding: 15px;
+            border-radius: 12px;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+        <h2>Consulta de Passaporte</h2>
+
+        <input id="numero" type="text" placeholder="Número do processo / passaporte">
+
+        <button onclick="consultar()">Consultar</button>
+
+        <div id="resultado" class="resultado">
+            <h3>Estado:</h3>
+            <p id="estado"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
